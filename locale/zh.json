@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Git 变更工作区",
+    "description": "从右侧栏引导页「Git 变更」卡片按文件夹树查看工作区及嵌套仓库的变更与 diff，支持多选文件夹筛选、文件类型图标和 GBK/二进制识别，仅使用本机 git。",
+    "detail": "docs/DETAIL.md"
+  }
+}
