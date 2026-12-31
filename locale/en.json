@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Git workspace changes",
+    "description": "Read-only folder tree of changes and diffs for workspace Git repositories, with multi-select folder filters, file-type icons, and GBK/binary handling; uses local git only.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}
